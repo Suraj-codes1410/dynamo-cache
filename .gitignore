@@ -1,0 +1,7 @@
+target/
+.idea/
+*.class
+.jqwik-database
+.jqwik-database/
+.ua/
+.DS_Store
